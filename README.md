@@ -1,5 +1,6 @@
 <div align="center">
   <img src="https://img.116119.xyz/img/2025/06/08/547d9cd9739b8e15a51e510342af3fb0.png" alt="DuckMail Logo" width="120" height="120">
+  <img width="512" height="512" alt="logo" src="https://github.com/user-attachments/assets/6367ec3b-f440-439b-b1d5-d68ff42ab166" />
 
   # DuckMail - 临时邮件服务
 
